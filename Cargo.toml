@@ -1,5 +1,5 @@
 [package]
-name = "mochi-zenz"
+name = "zenz-rust"
 version = "0.1.0"
 edition = "2021"
 description = "Fast CPU inference engine for the zenz-v3.5-xsmall kana-kanji conversion model"
@@ -7,6 +7,7 @@ license = "MIT"
 publish = false
 
 [lib]
+name = "zenz"
 crate-type = ["cdylib"]
 
 [features]
