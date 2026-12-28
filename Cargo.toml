@@ -1,0 +1,22 @@
+[package]
+name = "mochi-zenz"
+version = "0.1.0"
+edition = "2021"
+description = "Fast CPU inference engine for the zenz-v3.5-xsmall kana-kanji conversion model"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+default = []
+single-thread = []
+force-avx2 = []
+portable = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

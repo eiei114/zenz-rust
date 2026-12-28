@@ -1,0 +1,7 @@
+/target/
+*.gguf
+/convert
+/tests/zenz-check
+/tests/corrupt-test
+/tests/lifecycle-test
+__pycache__/
